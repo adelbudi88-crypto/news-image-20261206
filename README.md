@@ -1,5 +1,9 @@
 # The World in One Day — Sunday 6 December 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/adelbudi88-crypto/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/adelbudi88-crypto/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 A make.fun news-image entry (competition `news-image-20261206`, $100,
 50 paid, no fee): one 1024×1024 newspaper front page summing up the
 world's news of Sunday 6 December 2026.
