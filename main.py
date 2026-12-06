@@ -50,6 +50,14 @@ def fail(message):
 
 
 def main():
+    """Write the front page to OUT_DIR/entry.png.
+
+    Prefer drawing it fresh through draw.render(); if that path is
+    unavailable (e.g. no Pillow in the sandbox), fall back to the
+    pre-rendered entry.png shipped with the repo. Either way the
+    finished file must stay under the 1 MiB cap, and its sha256 is
+    printed so a repeat run can be compared byte for byte.
+    """
     os.makedirs(OUT_DIR, exist_ok=True)
     out = os.path.join(OUT_DIR, "entry.png")
     rendered = None
